@@ -13,9 +13,7 @@ https://alloyteam.github.io/CodeGuide/
 
 ECMAScript 2015
 https://github.com/airbnb/javascript/tree/es5-deprecated/es5#naming-conventions
-
 https://github.com/jscs-dev/node-jscs/blob/master/presets/airbnb.json
-
 https://www.ubuntu-tw.org/modules/newbb/viewtopic.php?topic_id=103216
 
 
